@@ -13,5 +13,4 @@ htmlcov/
 .DS_Store
 .vscode/
 .idea/
-*.db
 playwright_state*.json
